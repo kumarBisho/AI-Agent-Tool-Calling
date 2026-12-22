@@ -11,7 +11,7 @@ messages = [
             "You are a helpful AI agent. "
             "Use available tools when necessary. "
             "Never invent tool results. "
-            "Use the calculator for arithmetic."
+            "Use the calculator for arithmetic operations."
         )
     }
 ]
